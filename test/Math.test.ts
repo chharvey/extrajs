@@ -40,7 +40,7 @@ describe('xjs.Math', () => {
 
 	describe('.meanGeometric(...number[]): number', () => {
 		it('returs the geometric mean of all arguments.', () => {
-			assert.strictEqual(xjs_Math.meanGeometric(3, 4, 18), 6); // (3 * 4 * 18) ** (1/3)
+			assert.strictEqual(xjs_Math.meanGeometric(3, 4, 18), (3 * 4 * 18) ** (1 / 3));
 		});
 		it('throws when ±`Infinity` or `NaN` is received.', () => {
 			assert.throws(() => xjs_Math.meanGeometric(10, 18, 20, Infinity), assert.AssertionError);

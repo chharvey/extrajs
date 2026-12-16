@@ -28,13 +28,13 @@
     "fresh-install": "rm -rf ./node_modules/ ./package-lock.json && npm install",
     "compile": "rm -rf ./dist/ && tsc",
     "lint": "eslint . --ext .cjs,.cts,.js,.mjs,.mts,.ts",
-    "test": "tsx --test ./test/*.ts",
+    "test": "tsx --test './test/**/*.test.ts'",
     "docs": "rm -rf ./docs/api/ && typedoc",
     "ci": "npm run compile && npm run lint && npm run test && npm run docs",
     "prepublishOnly": "npm run ci"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
+    "@types/node": "^26.0.0",
     "@typescript-eslint/eslint-plugin": "^7.0.0",
     "@typescript-eslint/parser": "^7.0.0",
     "eslint": "^8.56.0",
@@ -42,6 +42,6 @@
     "typescript": "~5.4.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=26"
   }
 }
