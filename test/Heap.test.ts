@@ -1,9 +1,9 @@
-/* eslint-disable arrow-body-style */
-import * as assert from 'assert';
+import * as assert from 'node:assert';
+import {describe, it} from 'node:test';
 import {
 	EmptyStructureError,
 	Heap,
-} from '../src/index.js';
+} from '../src/index.ts';
 
 
 
@@ -18,7 +18,7 @@ function assert__shallowEqual<T>(arr1: readonly T[], arr2: typeof arr1): void {
 
 
 
-specify('assert__shallowEqual', () => {
+it('assert__shallowEqual', () => {
 	const arr = [1, 2, 3] as const;
 	assert__shallowEqual(arr, arr);
 	assert__shallowEqual(arr, [...arr]);

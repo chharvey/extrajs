@@ -1,4 +1,4 @@
-import {xjs_Number} from './Number.class.js';
+import {xjs_Number} from './Number.class.ts';
 
 /**
  * An error that is thrown when trying to access an object’s member

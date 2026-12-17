@@ -1,5 +1,6 @@
-import * as assert from 'assert';
-import {xjs_Map} from '../src/class/Map.class.js';
+import * as assert from 'node:assert';
+import {describe, it} from 'node:test';
+import {xjs_Map} from '../src/class/Map.class.ts';
 
 describe('xjs.Map', () => {
 	describe('.is', () => {
@@ -33,7 +34,7 @@ describe('xjs.Map', () => {
 	});
 
 
-	context('Equality Methods', () => {
+	describe('Equality Methods', () => {
 		type Key = {id: number};
 		const comparator = (a: Key, b: Key): boolean => a.id === b.id;
 

@@ -1,6 +1,7 @@
-import * as assert from 'assert';
-import {xjs_Math} from '../src/class/Math.class.js';
-import {NaNError} from '../src/class/NaNError.class.js';
+import * as assert from 'node:assert';
+import {describe, it} from 'node:test';
+import {xjs_Math} from '../src/class/Math.class.ts';
+import {NaNError} from '../src/class/NaNError.class.ts';
 
 describe('xjs.Math', () => {
 	describe('.mod(number, number | bigint): number', () => {
@@ -39,7 +40,7 @@ describe('xjs.Math', () => {
 
 	describe('.meanGeometric(...number[]): number', () => {
 		it('returs the geometric mean of all arguments.', () => {
-			assert.strictEqual(xjs_Math.meanGeometric(3, 4, 18), 6); // (3 * 4 * 18) ** (1/3)
+			assert.strictEqual(xjs_Math.meanGeometric(3, 4, 18), (3 * 4 * 18) ** (1 / 3));
 		});
 		it('throws when ±`Infinity` or `NaN` is received.', () => {
 			assert.throws(() => xjs_Math.meanGeometric(10, 18, 20, Infinity), assert.AssertionError);

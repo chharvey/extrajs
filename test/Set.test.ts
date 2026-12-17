@@ -1,5 +1,6 @@
-import * as assert from 'assert';
-import {xjs_Set} from '../src/class/Set.class.js';
+import * as assert from 'node:assert';
+import {describe, it} from 'node:test';
+import {xjs_Set} from '../src/class/Set.class.ts';
 
 describe('xjs.Set', () => {
 	describe('.isSubsetOf<U, T extends U>(ReadonlySet<T>, ReadonlySet<U>, ((U, U) -> boolean)?): boolean', () => {
@@ -37,7 +38,7 @@ describe('xjs.Set', () => {
 	});
 
 
-	context('Equality Methods', () => {
+	describe('Equality Methods', () => {
 		type El = {id: number};
 		const comparator = (a: El, b: El): boolean => a.id === b.id;
 
@@ -84,24 +85,24 @@ describe('xjs.Set', () => {
 	});
 
 
-	context('Operation Methods', () => {
+	describe('Operation Methods', () => {
 		type Item = {id: number};
 		const comparator = (a: Item, b: Item): boolean => a.id === b.id;
 		const a: ReadonlySet<Item> = new Set([{id: 1}, {id: 2}, {id: 3}]);
 		const b: ReadonlySet<Item> = new Set([{id: 2}, {id: 3}, {id: 4}]);
-		specify('.intersection', () => {
+		it('.intersection', () => {
 			assert.deepStrictEqual(
 				xjs_Set.intersection(a, b, comparator),
 				new Set([{id: 2}, {id: 3}]),
 			);
 		});
-		specify('.union', () => {
+		it('.union', () => {
 			assert.deepStrictEqual(
 				xjs_Set.union(a, b, comparator),
 				new Set([{id: 1}, {id: 2}, {id: 3}, {id: 4}]),
 			);
 		});
-		specify('.difference', () => {
+		it('.difference', () => {
 			assert.deepStrictEqual(
 				xjs_Set.difference(a, b, comparator),
 				new Set([{id: 1}]),
@@ -111,7 +112,7 @@ describe('xjs.Set', () => {
 				new Set([{id: 4}]),
 			);
 		});
-		specify('.symmetricDifference', () => {
+		it('.symmetricDifference', () => {
 			assert.deepStrictEqual(
 				xjs_Set.symmetricDifference(a, b, comparator),
 				new Set([{id: 1}, {id: 4}]),

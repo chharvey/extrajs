@@ -1,7 +1,7 @@
-import * as assert from 'assert';
+import * as assert from 'node:assert';
 
-import {NaNError} from './NaNError.class.js';
-import {xjs_Object} from './Object.class.js';
+import {NaNError} from './NaNError.class.ts';
+import {xjs_Object} from './Object.class.ts';
 
 
 export enum NumericType {

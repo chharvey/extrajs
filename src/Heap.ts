@@ -55,7 +55,7 @@ function parent_index_of(index: number): number {
  * with the exception of the root node, which has no parent.
  *
  * @see https://en.wikipedia.org/wiki/Heap_(data_structure)
- * @typeparam T the type of node value in this Heap
+ * @typeParam T the type of node value in this Heap
  */
 export class Heap<T> {
 	/**
@@ -83,7 +83,7 @@ export class Heap<T> {
 			} else {
 				// see https://en.wikipedia.org/wiki/Binary_heap
 				// This takes `O(n * log n)` time. It’s slow!
-				false && initial_items.forEach((item) => this.push(item)); // eslint-disable-line @typescript-eslint/no-unnecessary-condition
+				false && initial_items.forEach((item) => this.push(item));
 				// This takes `O(n)` time. A little faster.
 				this.#internal = [...initial_items];
 				this.resift();
