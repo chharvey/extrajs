@@ -1,4 +1,5 @@
 import * as assert from 'assert';
+import {describe, it} from 'node:test';
 import {xjs_Math} from '../src/class/Math.class.js';
 import {NaNError} from '../src/class/NaNError.class.js';
 

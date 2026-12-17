@@ -1,4 +1,5 @@
 import * as assert from 'assert';
+import {describe, it} from 'node:test';
 import {xjs_Promise} from '../src/class/Promise.class.js';
 
 describe('xjs.Promise', () => {

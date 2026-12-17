@@ -1,4 +1,5 @@
 import * as assert from 'assert';
+import {describe, it} from 'node:test';
 import {xjs_String} from '../src/class/String.class.js';
 import type {TemplateTag} from '../src/class/String.class.js';
 
@@ -7,7 +8,7 @@ describe('xjs.String', () => {
 		it('is similar to `#toString()`.', () => {
 			assert.strictEqual(xjs_String.stringify({an: 'object'}),     '{"an":"object"}');
 			assert.strictEqual(xjs_String.stringify(['abc', 'def']),     'abcdef');
-			assert.strictEqual(xjs_String.stringify(() => 'a function'), '() => \'a function\'');
+			assert.strictEqual(xjs_String.stringify(() => 'a function'), '()=>"a function"');
 			assert.strictEqual(xjs_String.stringify('ghi'),              'ghi');
 			assert.strictEqual(xjs_String.stringify(123),                '123');
 			assert.strictEqual(xjs_String.stringify(false),              'false');

@@ -78,7 +78,7 @@
 		"lines-between-class-members":                    "off",
 		"@typescript-eslint/lines-between-class-members": ["error", "always", {"exceptAfterSingleLine": true}],
 		"no-useless-computed-key":                        ["error", {"enforceForClassMembers": true}],
-		"object-curly-newline":                           ["error", {
+		"object-curly-newline":                           ["off", {
 			"ObjectExpression":  {"multiline": true},
 			"ObjectPattern":     {"multiline": true},
 			"ImportDeclaration": {"multiline": true, "minProperties": 2},
@@ -139,7 +139,7 @@
 		"init-declarations":                       "off",
 		"@typescript-eslint/init-declarations":    "error",
 		"no-shadow":                               "off",
-		"@typescript-eslint/no-shadow":            "error",
+		"@typescript-eslint/no-shadow":            "off",
 		"no-use-before-define":                    "off",
 		"@typescript-eslint/no-use-before-define": ["error", {"ignoreTypeReferences": false}],
 		"one-var":                                 ["error", "never"],

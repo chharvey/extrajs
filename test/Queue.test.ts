@@ -1,5 +1,6 @@
 /* eslint-disable arrow-body-style */
 import * as assert from 'assert';
+import {describe, it} from 'node:test';
 import {
 	EmptyStructureError,
 	Queue,
@@ -185,7 +186,7 @@ describe('EditableQueue', () => {
 	});
 
 
-	context('promote', () => {
+	describe('promote', () => {
 		describe('#promote(T, number)', () => {
 			it('returns the original modified queue.', () => {
 				const queue = new EditableQueue<string>(...CARDS);
@@ -219,7 +220,7 @@ describe('EditableQueue', () => {
 	});
 
 
-	context('demote', () => {
+	describe('demote', () => {
 		describe('#demote(T, number)', () => {
 			it('returns the original modified queue.', () => {
 				const queue = new EditableQueue<string>(...CARDS);
@@ -253,7 +254,7 @@ describe('EditableQueue', () => {
 	});
 
 
-	context('promoteToStart', () => {
+	describe('promoteToStart', () => {
 		describe('#promoteToStart(T)', () => {
 			it('returns the original modified queue.', () => {
 				const queue = new EditableQueue<string>(...CARDS);
@@ -279,7 +280,7 @@ describe('EditableQueue', () => {
 	});
 
 
-	context('demoteToEnd', () => {
+	describe('demoteToEnd', () => {
 		describe('#demoteToEnd(T)', () => {
 			it('returns the original modified queue.', () => {
 				const queue = new EditableQueue<string>(...CARDS);
@@ -330,7 +331,7 @@ describe('EditableQueue', () => {
 	});
 
 
-	context('remove', () => {
+	describe('remove', () => {
 		describe('#remove(T)', () => {
 			it('returns the original modified queue.', () => {
 				const queue = new EditableQueue<string>(...items);

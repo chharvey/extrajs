@@ -1,4 +1,5 @@
 import * as assert from 'assert';
+import {describe, it} from 'node:test';
 import {xjs_Map} from '../src/class/Map.class.js';
 
 describe('xjs.Map', () => {
@@ -33,7 +34,7 @@ describe('xjs.Map', () => {
 	});
 
 
-	context('Equality Methods', () => {
+	describe('Equality Methods', () => {
 		type Key = {id: number};
 		const comparator = (a: Key, b: Key): boolean => a.id === b.id;
 

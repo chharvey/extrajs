@@ -16,13 +16,13 @@ export {xjs_Set     as Set}     from './class/Set.class.js';
 export {xjs_String  as String}  from './class/String.class.js';
 
 export {NumericType} from './class/Number.class.js';
-export {TemplateTag} from './class/String.class.js';
+export type {TemplateTag} from './class/String.class.js';
 
 export {IndexOutOfBoundsError} from './class/IndexOutOfBoundsError.class.js';
 export {NaNError} from './class/NaNError.class.js';
 
 export {
-	ReadonlyLinkedList,
+	type ReadonlyLinkedList,
 	LinkedList,
 } from './LinkedList.js';
 export {Stack} from './Stack.js';

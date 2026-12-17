@@ -1,4 +1,5 @@
 import * as assert from 'assert';
+import {describe, it} from 'node:test';
 import {xjs_Object} from '../src/class/Object.class.js';
 
 describe('xjs.Object', () => {

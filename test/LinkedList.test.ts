@@ -1,5 +1,6 @@
 /* eslint-disable arrow-body-style */
 import * as assert from 'assert';
+import {describe, it} from 'node:test';
 import {
 	LinkedList,
 	type ReadonlyLinkedList,
@@ -36,7 +37,7 @@ describe('LinkedList', () => {
 	});
 
 
-	context('findFirstIndex', () => {
+	describe('findFirstIndex', () => {
 		const list: ReadonlyLinkedList<string> = new LinkedList<string>(...items);
 
 		describe('#findFirstIndex(T)', () => {

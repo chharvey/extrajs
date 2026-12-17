@@ -1,4 +1,5 @@
 import * as assert from 'assert';
+import {describe, it, beforeEach} from 'node:test';
 import {Stack} from '../src/index.js';
 
 
