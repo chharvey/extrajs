@@ -1,6 +1,6 @@
 {
   "name": "extrajs",
-  "version": "0.27.0",
+  "version": "0.27.1",
   "description": "Javascript helpers for lazy people.",
   "keywords": [
     "javascript",
@@ -16,8 +16,7 @@
   "license": "MIT",
   "author": "Chris Harvey <1362083+chharvey@users.noreply.github.com>",
   "files": [
-    "dist/",
-    "tsconfig.json"
+    "./dist/"
   ],
   "main": "dist/index.js",
   "type": "module",
@@ -26,25 +25,19 @@
     "url": "git+https://github.com/chharvey/extrajs.git"
   },
   "scripts": {
-    "predist": "eslint . --ext .cjs,.cts,.js,.mjs,.mts,.ts",
-    "dist": "tsc",
-    "test": "mocha -r ts-node/esm --loader='ts-node/esm' './test/*.ts'",
-    "docs": "typedoc",
-    "build": "rm -rf ./dist/ ./docs/api/ && npm run dist && npm run test && npm run docs",
-    "prepublishOnly": "npm run build"
+    "fresh-install": "rm -rf ./node_modules/ ./package-lock.json && npm install",
+    "compile": "rm -rf ./dist/ && tsc --project ./src/ && tsc --project ./test/",
+    "test": "tsx --test './test/**/*.test.ts'",
+    "docs": "rm -rf ./docs/api/ && typedoc",
+    "ci": "npm run compile && npm run test && npm run docs",
+    "prepublishOnly": "npm run ci"
   },
   "devDependencies": {
-    "@types/mocha": "^10.0.0",
-    "@types/node": "^20.0.0",
-    "@typescript-eslint/eslint-plugin": "^7.0.0",
-    "@typescript-eslint/parser": "^7.0.0",
-    "eslint": "^8.56.0",
-    "mocha": "^10.0.0",
-    "ts-node": "^10.0.0",
-    "typedoc": "^0.25.0",
-    "typescript": "~5.4.0"
+    "@types/node": "^26.0.0",
+    "typedoc": "^0.28.20",
+    "typescript": "~6.0.3"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=26"
   }
 }

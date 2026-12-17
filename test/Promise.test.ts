@@ -1,5 +1,6 @@
-import * as assert from 'assert';
-import {xjs_Promise} from '../src/class/Promise.class.js';
+import * as assert from 'node:assert';
+import {describe, it} from 'node:test';
+import {xjs_Promise} from '../src/class/Promise.class.ts';
 
 describe('xjs.Promise', () => {
 	describe('.any<T>((T | Promise<T>)[]): Promise<T>', () => {

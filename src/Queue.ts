@@ -13,7 +13,7 @@ import {throw_error} from './utils-private.js';
  * - `push()`: append an item to the queue
  * - `pop()`: remove the first item from the queue
  *
- * @typeparam T : the type of items in this Queue
+ * @typeParam T : the type of items in this Queue
  */
 export class Queue<T> {
 	protected readonly internal: LinkedList<T>;
@@ -50,7 +50,7 @@ export class Queue<T> {
  * - `items`: inspect a copy of the entire queue as an array
  * - `get()`: inspect an arbitrary item in the queue
  *
- * @typeparam T : the type of items in this ReadableQueue
+ * @typeParam T : the type of items in this ReadableQueue
  */
 export class ReadableQueue<T> extends Queue<T> {
 	public get length(): number {
@@ -83,7 +83,7 @@ export class ReadableQueue<T> extends Queue<T> {
  * - `remove()`:                  remove an arbitrary item from the queue
  * - `clear()`:                   remove all items from the queue
  *
- * @typeparam T : the type of items in this EditableQueue
+ * @typeParam T : the type of items in this EditableQueue
  */
 export class EditableQueue<T> extends ReadableQueue<T> {
 	public promoteByIndex(index: number, slots: number = 1): this {

@@ -4,7 +4,7 @@
  * and items can be removed from the list, but also only from the end.
  * Thus when removing items, the first item removed is the last item added.
  * The order of items stored in the list is the order they were inserted.
- * @typeparam T the type of items in this Stack
+ * @typeParam T the type of items in this Stack
  */
 export class Stack<T> {
 	/** Internal implemenation of this Stack’s data. */

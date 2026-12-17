@@ -1,0 +1,26 @@
+{
+	"compilerOptions": {
+		// Type Checking
+		"exactOptionalPropertyTypes":         true,
+		"noImplicitOverride":                 true,
+		"noImplicitReturns":                  true,
+		"noPropertyAccessFromIndexSignature": true,
+
+		// Modules
+		"module":                          "esnext", // BUG: https://github.com/microsoft/TypeScript/issues/63330
+		"rewriteRelativeImportExtensions": true,
+		"resolveJsonModule":               true,
+		"types":                           ["node"],
+
+		// Emit
+		"declaration":   true,
+		"noEmitOnError": true,
+
+		// Interop Constraints
+		"allowSyntheticDefaultImports": true,
+		"verbatimModuleSyntax":         true,
+
+		// Completeness
+		"skipLibCheck": true,
+	},
+}

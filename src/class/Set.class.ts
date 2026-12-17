@@ -1,5 +1,5 @@
-import {xjs_Object} from './Object.class.js';
-import type {xjs_Array} from './Array.class.js';
+import {xjs_Object} from './Object.class.ts';
+import type {xjs_Array} from './Array.class.ts';
 
 
 /**
@@ -12,7 +12,7 @@ export class xjs_Set {
 	 * Test whether two sets have “the same” elements.
 	 *
 	 * Similar to {@link xjs_Array.is}, but for sets, the order of elements is not important.
-	 * @typeparam T - the type of elements in the sets
+	 * @typeParam T - the type of elements in the sets
 	 * @param   a the first set
 	 * @param   b the second set
 	 * @param   predicate check the “sameness” of corresponding elements of `a` and `b`
@@ -25,7 +25,7 @@ export class xjs_Set {
 	/**
 	 * Return a new set with elements that pass the provided predicate function.
 	 * @see https://github.com/tc39/proposal-collection-methods
-	 * @typeparam T - the type of elements in the set
+	 * @typeParam T - the type of elements in the set
 	 * @param   set the set to filter
 	 * @param   predicate function to test each element of the set
 	 * @param   this_arg object to use as `this` when executing `predicate`
@@ -38,7 +38,7 @@ export class xjs_Set {
 	/**
 	 * Return a value found in the set that satisfies the predicate, or `null` if none is found.
 	 * @see https://github.com/tc39/proposal-collection-methods
-	 * @typeparam T - the type of elements in the set
+	 * @typeParam T - the type of elements in the set
 	 * @param   set the set to search
 	 * @param   predicate function to test each element of the set
 	 * @param   this_arg object to use as `this` when executing `predicate`
@@ -51,8 +51,8 @@ export class xjs_Set {
 	/**
 	 * Return a new Set with the results of calling a provided function on every element in the given Set.
 	 * @see https://github.com/tc39/proposal-collection-methods
-	 * @typeparam T - the type of elements in the set
-	 * @typeparam U - the type of new elements returned by the callback
+	 * @typeParam T - the type of elements in the set
+	 * @typeParam U - the type of new elements returned by the callback
 	 * @param   set the set to map
 	 * @param   callback the function to call on each element of the set
 	 * @param   this_arg object to use as `this` when executing `callback`
@@ -67,8 +67,8 @@ export class xjs_Set {
 	 *
 	 * Note that if `a` is an empty set, this method returns `true`.
 	 * @see https://github.com/tc39/proposal-set-methods
-	 * @typeparam T - the type of elements in `a`
-	 * @typeparam U - the type of elements in `b`
+	 * @typeParam T - the type of elements in `a`
+	 * @typeParam U - the type of elements in `b`
 	 * @param   a the smaller set
 	 * @param   b the larger set
 	 * @param   predicate check the “sameness” of corresponding elements of `a` and `b`
@@ -81,8 +81,8 @@ export class xjs_Set {
 	/**
 	 * {@link xjs_Set.isSubsetOf}, but with the parameters switched.
 	 * @see https://github.com/tc39/proposal-set-methods
-	 * @typeparam T - the type of elements in `a`
-	 * @typeparam U - the type of elements in `b`
+	 * @typeParam T - the type of elements in `a`
+	 * @typeParam U - the type of elements in `b`
 	 * @param   a the larger set
 	 * @param   b the smaller set
 	 * @param   predicate check the “sameness” of corresponding elements of `a` and `b`
@@ -95,8 +95,8 @@ export class xjs_Set {
 	/**
 	 * Return the union (disjunction) of two sets: the set of elements that are in either set (or both sets).
 	 * @see https://github.com/tc39/proposal-set-methods
-	 * @typeparam T - the type of elements in the `a`
-	 * @typeparam U - the type of elements in the `b`
+	 * @typeParam T - the type of elements in the `a`
+	 * @typeParam U - the type of elements in the `b`
 	 * @param   a the first set
 	 * @param   b the second set
 	 * @param   comparator a comparator function
@@ -117,8 +117,8 @@ export class xjs_Set {
 	/**
 	 * Return the intersection (conjunction) of two sets: the set of elements that are in both sets.
 	 * @see https://github.com/tc39/proposal-set-methods
-	 * @typeparam T - the type of elements in `a`
-	 * @typeparam U - the type of elements in `b`
+	 * @typeParam T - the type of elements in `a`
+	 * @typeParam U - the type of elements in `b`
 	 * @param   a the first set
 	 * @param   b the second set
 	 * @param   comparator a comparator function
@@ -144,8 +144,8 @@ export class xjs_Set {
 	/**
 	 * Return the difference (nonimplication) of two sets: the set of elements in `a`, but not in `b`.
 	 * @see https://github.com/tc39/proposal-set-methods
-	 * @typeparam T - the type of elements in `a`
-	 * @typeparam U - the type of elements in `b`
+	 * @typeParam T - the type of elements in `a`
+	 * @typeParam U - the type of elements in `b`
 	 * @param   a the first set
 	 * @param   b the second set
 	 * @param   comparator a comparator function
@@ -175,8 +175,8 @@ export class xjs_Set {
 	 * - `difference( union(a,b) , intersection(a,b) )`
 	 * - `union( difference(a,b) , difference(b,a) )`
 	 * @see https://github.com/tc39/proposal-set-methods
-	 * @typeparam T - the type of elements in `a`
-	 * @typeparam U - the type of elements in `b`
+	 * @typeParam T - the type of elements in `a`
+	 * @typeParam U - the type of elements in `b`
 	 * @param   a the first set
 	 * @param   b the second set
 	 * @param   comparator a comparator function

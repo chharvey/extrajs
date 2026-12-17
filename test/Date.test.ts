@@ -1,5 +1,6 @@
-import * as assert from 'assert';
-import {xjs_Date} from '../src/class/Date.class.js';
+import * as assert from 'node:assert';
+import {describe, it} from 'node:test';
+import {xjs_Date} from '../src/class/Date.class.ts';
 
 describe('xjs.Date', () => {
 	describe('.format(Date, string): string', () => {

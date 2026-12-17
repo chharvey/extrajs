@@ -1,5 +1,6 @@
-import * as assert from 'assert';
-import {xjs_Object} from '../src/class/Object.class.js';
+import * as assert from 'node:assert';
+import {describe, it} from 'node:test';
+import {xjs_Object} from '../src/class/Object.class.ts';
 
 describe('xjs.Object', () => {
 	describe('.is<T>(T, T, ((T[keyof T], T[keyof T]) => boolean)?): boolean', () => {
@@ -25,11 +26,11 @@ describe('xjs.Object', () => {
 			assert.strictEqual(xjs_Object.typeOf(21 + 21),                                                   'number');
 			assert.strictEqual(xjs_Object.typeOf(true),                                                      'boolean');
 			assert.strictEqual(xjs_Object.typeOf('true'),                                                    'string');
-			assert.strictEqual(xjs_Object.typeOf(class { public constructor() {} }),                         'function'); // eslint-disable-line @typescript-eslint/brace-style, @typescript-eslint/no-useless-constructor
-			assert.strictEqual(xjs_Object.typeOf(function () { return 'true'; }),                            'function'); // eslint-disable-line prefer-arrow-callback, @typescript-eslint/brace-style
+			assert.strictEqual(xjs_Object.typeOf(class { public constructor() {} }),                         'function');
+			assert.strictEqual(xjs_Object.typeOf(function () { return 'true'; }),                            'function');
 			assert.strictEqual(xjs_Object.typeOf(() => 'true'),                                              'function');
 			assert.strictEqual(xjs_Object.typeOf(undefined),                                                 'undefined');
-			assert.strictEqual(xjs_Object.typeOf((() => { let x; return x; })()),                            'undefined'); // eslint-disable-line @typescript-eslint/brace-style, @typescript-eslint/init-declarations
+			assert.strictEqual(xjs_Object.typeOf((() => { let x; return x; })()),                            'undefined');
 		});
 	});
 
