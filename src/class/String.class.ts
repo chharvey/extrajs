@@ -42,7 +42,7 @@ export class xjs_String {
 		return new Map<string, (arg: unknown) => string>([
 			['object',    (arg) => JSON.stringify(arg as object)],
 			['array',     (arg) => (arg as unknown[]).join('')],
-			['function',  (arg) => (arg as Function).toString()], // eslint-disable-line @typescript-eslint/ban-types
+			['function',  (arg) => (arg as Function).toString()],
 			['string',    (arg) => arg as string],
 			['number',    (arg) => (arg as number).toString()],
 			['boolean',   (arg) => (arg as boolean).toString()],

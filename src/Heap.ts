@@ -83,7 +83,7 @@ export class Heap<T> {
 			} else {
 				// see https://en.wikipedia.org/wiki/Binary_heap
 				// This takes `O(n * log n)` time. It’s slow!
-				false && initial_items.forEach((item) => this.push(item)); // eslint-disable-line @typescript-eslint/no-unnecessary-condition
+				false && initial_items.forEach((item) => this.push(item));
 				// This takes `O(n)` time. A little faster.
 				this.#internal = [...initial_items];
 				this.resift();

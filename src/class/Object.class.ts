@@ -161,7 +161,7 @@ export class xjs_Object {
 	 * @returns the looked-up function, returning <T>
 	 * @throws  {ReferenceError} when failing to find a lookup value
 	 */
-	public static switch<T>(key: string, dictionary: Record<string, ((this: any, ...args: any[]) => T) | undefined>): (this: any, ...args: any[]) => T { // eslint-disable-line @typescript-eslint/no-explicit-any
+	public static switch<T>(key: string, dictionary: Record<string, ((this: any, ...args: any[]) => T) | undefined>): (this: any, ...args: any[]) => T {
 		let returned = dictionary[key];
 		if (!returned) {
 			console.warn(`Key '${ key }' cannot be found. Using key 'default'…`);
