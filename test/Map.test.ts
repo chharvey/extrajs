@@ -1,6 +1,6 @@
 import * as assert from 'node:assert';
 import {describe, it} from 'node:test';
-import {xjs_Map} from '../src/class/Map.class.js';
+import {xjs_Map} from '../src/class/Map.class.ts';
 
 describe('xjs.Map', () => {
 	describe('.is', () => {

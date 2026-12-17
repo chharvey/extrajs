@@ -3,8 +3,8 @@ import {describe, it} from 'node:test';
 import {
 	xjs_Number,
 	NumericType,
-} from '../src/class/Number.class.js';
-import {NaNError} from '../src/class/NaNError.class.js';
+} from '../src/class/Number.class.ts';
+import {NaNError} from '../src/class/NaNError.class.ts';
 
 describe('xjs.Number', () => {
 	describe('.assertType(number, NumericType?): void', () => {

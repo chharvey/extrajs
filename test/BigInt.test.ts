@@ -1,7 +1,7 @@
 import * as assert from 'node:assert';
 import {describe, it} from 'node:test';
-import {xjs_BigInt} from '../src/class/BigInt.class.js';
-import {NumericType} from '../src/class/Number.class.js';
+import {xjs_BigInt} from '../src/class/BigInt.class.ts';
+import {NumericType} from '../src/class/Number.class.ts';
 
 describe('xjs.BigInt', () => {
 	describe('.assertType(bigint, NumericType?): void', () => {

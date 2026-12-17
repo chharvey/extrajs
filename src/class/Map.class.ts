@@ -1,6 +1,6 @@
-import {xjs_Object} from './Object.class.js';
-import {xjs_Array} from './Array.class.js';
-import type {xjs_Set} from './Set.class.js';
+import {xjs_Object} from './Object.class.ts';
+import {xjs_Array} from './Array.class.ts';
+import type {xjs_Set} from './Set.class.ts';
 
 
 /**

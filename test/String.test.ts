@@ -1,7 +1,7 @@
 import * as assert from 'node:assert';
 import {describe, it} from 'node:test';
-import {xjs_String} from '../src/class/String.class.js';
-import type {TemplateTag} from '../src/class/String.class.js';
+import {xjs_String} from '../src/class/String.class.ts';
+import type {TemplateTag} from '../src/class/String.class.ts';
 
 describe('xjs.String', () => {
 	describe('.stringify(unknown): string', () => {

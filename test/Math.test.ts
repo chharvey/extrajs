@@ -1,7 +1,7 @@
 import * as assert from 'node:assert';
 import {describe, it} from 'node:test';
-import {xjs_Math} from '../src/class/Math.class.js';
-import {NaNError} from '../src/class/NaNError.class.js';
+import {xjs_Math} from '../src/class/Math.class.ts';
+import {NaNError} from '../src/class/NaNError.class.ts';
 
 describe('xjs.Math', () => {
 	describe('.mod(number, number | bigint): number', () => {

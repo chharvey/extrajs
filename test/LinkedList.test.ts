@@ -3,7 +3,7 @@ import {describe, it} from 'node:test';
 import {
 	LinkedList,
 	type ReadonlyLinkedList,
-} from '../src/index.js';
+} from '../src/index.ts';
 
 
 

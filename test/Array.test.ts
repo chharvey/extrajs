@@ -1,6 +1,6 @@
 import * as assert from 'node:assert';
 import {describe, it} from 'node:test';
-import {xjs_Array} from '../src/class/Array.class.js';
+import {xjs_Array} from '../src/class/Array.class.ts';
 
 describe('xjs.Array', () => {
 	describe('.is<T>(readonly T[], readonly T[], ((T, T) -> boolean)?): boolean', () => {

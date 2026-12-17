@@ -1,4 +1,4 @@
-import {xjs_Object} from './Object.class.js';
+import {xjs_Object} from './Object.class.ts';
 
 
 

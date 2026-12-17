@@ -1,5 +1,5 @@
-import {xjs_Object} from './Object.class.js';
-import type {xjs_Array} from './Array.class.js';
+import {xjs_Object} from './Object.class.ts';
+import type {xjs_Array} from './Array.class.ts';
 
 
 /**

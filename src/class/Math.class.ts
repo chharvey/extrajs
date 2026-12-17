@@ -1,8 +1,8 @@
 import {
 	xjs_Number,
 	NumericType,
-} from './Number.class.js';
-import {xjs_BigInt} from './BigInt.class.js';
+} from './Number.class.ts';
+import {xjs_BigInt} from './BigInt.class.ts';
 
 
 /**

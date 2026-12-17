@@ -1,4 +1,4 @@
-import {xjs_Array} from './Array.class.js';
+import {xjs_Array} from './Array.class.ts';
 
 
 /**

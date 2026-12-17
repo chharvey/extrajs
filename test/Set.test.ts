@@ -1,6 +1,6 @@
 import * as assert from 'node:assert';
 import {describe, it} from 'node:test';
-import {xjs_Set} from '../src/class/Set.class.js';
+import {xjs_Set} from '../src/class/Set.class.ts';
 
 describe('xjs.Set', () => {
 	describe('.isSubsetOf<U, T extends U>(ReadonlySet<T>, ReadonlySet<U>, ((U, U) -> boolean)?): boolean', () => {

@@ -5,7 +5,7 @@ import {
 	Queue,
 	ReadableQueue,
 	EditableQueue,
-} from '../src/index.js';
+} from '../src/index.ts';
 
 
 

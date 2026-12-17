@@ -1,6 +1,6 @@
 import * as assert from 'node:assert';
 import {describe, it} from 'node:test';
-import {xjs_Object} from '../src/class/Object.class.js';
+import {xjs_Object} from '../src/class/Object.class.ts';
 
 describe('xjs.Object', () => {
 	describe('.is<T>(T, T, ((T[keyof T], T[keyof T]) => boolean)?): boolean', () => {
