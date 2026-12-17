@@ -25,9 +25,4 @@
 		"skipLibCheck": true,
 	},
 	"include": ["./src/"],
-	"typedocOptions": {
-		"name":        "extrajs",
-		"entryPoints": ["./src/index.ts"],
-		"out":         "./docs/api/",
-	},
 }
