@@ -1,4 +1,4 @@
-import * as assert from 'assert';
+import * as assert from 'node:assert';
 import {xjs_Object} from './Object.class.js';
 import {xjs_Number} from './Number.class.js';
 import {IndexOutOfBoundsError} from './IndexOutOfBoundsError.class.js';
