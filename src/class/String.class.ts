@@ -10,8 +10,8 @@ import {xjs_Object} from './Object.class.ts';
  * declare const template: unknown;
  * tag`This is a ${ template } literal.`;
  * ```
- * @typeparam Return  the return type of the function
- * @typeparam Interps the types of interpolations arguments
+ * @typeParam Return  the return type of the function
+ * @typeParam Interps the types of interpolations arguments
  * @param strings        the string literals in the template literal
  * @param interpolations the interpolated expressions in the template literal
  * @returns implementation-defined

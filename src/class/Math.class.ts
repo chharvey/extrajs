@@ -6,8 +6,9 @@ import {xjs_BigInt} from './BigInt.class.ts';
 
 
 /**
- * @summary Additional static members for the native Math class.
- * @description Does not extend the native Math class.
+ * Additional static members for the native Math class.
+ *
+ * Does not extend the native Math class.
  */
 export class xjs_Math {
 	/**
