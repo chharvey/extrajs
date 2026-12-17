@@ -1,7 +1,7 @@
 export default {
 	name:                                'extrajs',
 	entryPoints:                         ['./src/index.ts'],
-	tsconfig:                            './tsconfig.json',
+	tsconfig:                            './src/tsconfig.json',
 	useFirstParagraphOfCommentAsSummary: true,
 	includeVersion:                      true,
 	gitRevision:                         'gh-pages',

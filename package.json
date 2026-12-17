@@ -26,7 +26,7 @@
   },
   "scripts": {
     "fresh-install": "rm -rf ./node_modules/ ./package-lock.json && npm install",
-    "compile": "rm -rf ./dist/ && tsc",
+    "compile": "rm -rf ./dist/ && tsc --project ./src/ && tsc --project ./test/",
     "test": "tsx --test './test/**/*.test.ts'",
     "docs": "rm -rf ./docs/api/ && typedoc",
     "ci": "npm run compile && npm run test && npm run docs",
@@ -35,7 +35,7 @@
   "devDependencies": {
     "@types/node": "^26.0.0",
     "typedoc": "^0.28.20",
-    "typescript": "~5.4.0"
+    "typescript": "~6.0.3"
   },
   "engines": {
     "node": ">=26"
