@@ -7,6 +7,7 @@
 export {xjs_Array   as Array}   from './class/Array.class.ts';
 export {xjs_BigInt  as BigInt}  from './class/BigInt.class.ts';
 export {xjs_Date    as Date}    from './class/Date.class.ts';
+export {xjs_Function as Function} from './class/Function.class.ts';
 export {xjs_Map     as Map}     from './class/Map.class.ts';
 export {xjs_Math    as Math}    from './class/Math.class.ts';
 export {xjs_Number  as Number}  from './class/Number.class.ts';
